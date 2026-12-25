@@ -1,0 +1,312 @@
+/* ===========================
+   SKILLS SECTION
+=========================== */
+
+.skills{
+    padding:120px 0;
+    background:#151528;
+    overflow:hidden;
+    position:relative;
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.skills-title{
+    text-align:center;
+    margin-bottom:70px;
+    padding:0 8%;
+}
+
+.skills-title span{
+    color:#8b8ba7;
+    letter-spacing:3px;
+    font-size:14px;
+    font-weight:600;
+}
+
+.skills-title h2{
+    color:#fff;
+    font-size:52px;
+    margin:15px 0;
+}
+
+.skills-title p{
+    max-width:700px;
+    margin:auto;
+    color:#bdbdd1;
+    line-height:1.8;
+    font-size:17px;
+}
+
+/* ===========================
+   SLIDER
+=========================== */
+
+.slider{
+    position:relative;
+    width:100%;
+    overflow:hidden;
+    margin:30px 0;
+}
+
+/* Fade Effect */
+
+.slider::before,
+.slider::after{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    width:180px;
+
+    height:100%;
+
+    z-index:10;
+
+}
+
+.slider::before{
+
+    left:0;
+
+    background:linear-gradient(
+        to right,
+        #151528,
+        transparent
+    );
+
+}
+
+.slider::after{
+
+    right:0;
+
+    background:linear-gradient(
+        to left,
+        #151528,
+        transparent
+    );
+
+}
+
+/* ===========================
+   TRACK
+=========================== */
+
+.slide-track{
+
+    display:flex;
+
+    width:max-content;
+
+    gap:25px;
+
+    animation:scroll 35s linear infinite;
+
+}
+
+.reverse .slide-track{
+
+    animation:scrollReverse 35s linear infinite;
+
+}
+
+/* Pause Animation */
+
+.slider:hover .slide-track{
+
+    animation-play-state:paused;
+
+}
+
+/* ===========================
+   CARD
+=========================== */
+
+.skill-card{
+
+    min-width:180px;
+
+    height:150px;
+
+    background:rgba(255,255,255,.05);
+
+    backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    border-radius:22px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.35s;
+
+}
+
+.skill-card:hover{
+
+    transform:translateY(-10px);
+
+    border-color:#4F7CFF;
+
+    box-shadow:0 15px 40px rgba(79,124,255,.25);
+
+}
+
+.icon{
+
+    font-size:55px;
+
+    color:#fff;
+
+    margin-bottom:18px;
+
+    transition:.35s;
+
+}
+
+.skill-card:hover .icon{
+
+    color:#4F7CFF;
+
+    transform:scale(1.15) rotate(8deg);
+
+}
+
+.skill-card h4{
+
+    color:#fff;
+
+    font-size:18px;
+
+    font-weight:500;
+
+}
+
+/* ===========================
+   ANIMATION
+=========================== */
+
+@keyframes scroll{
+
+    0%{
+
+        transform:translateX(0);
+
+    }
+
+    100%{
+
+        transform:translateX(-50%);
+
+    }
+
+}
+
+@keyframes scrollReverse{
+
+    0%{
+
+        transform:translateX(-50%);
+
+    }
+
+    100%{
+
+        transform:translateX(0);
+
+    }
+
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:992px){
+
+    .skills-title h2{
+
+        font-size:42px;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .skills{
+
+        padding:90px 0;
+
+    }
+
+    .skills-title{
+
+        padding:0 25px;
+
+    }
+
+    .skills-title h2{
+
+        font-size:34px;
+
+    }
+
+    .skills-title p{
+
+        font-size:15px;
+
+    }
+
+    .skill-card{
+
+        min-width:150px;
+
+        height:130px;
+
+    }
+
+    .icon{
+
+        font-size:45px;
+
+    }
+
+    .skill-card h4{
+
+        font-size:16px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .slider::before,
+    .slider::after{
+
+        width:70px;
+
+    }
+
+    .skill-card{
+
+        min-width:130px;
+
+        height:120px;
+
+    }
+
+}

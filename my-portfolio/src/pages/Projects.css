@@ -1,0 +1,222 @@
+.projects{
+    padding:120px 8%;
+    background:#F8F9FC;
+}
+
+.projects-title{
+    text-align:center;
+    margin-bottom:70px;
+}
+
+.projects-title span{
+    letter-spacing:4px;
+    color:#777;
+    font-weight:600;
+}
+
+.projects-title h2{
+    font-size:55px;
+    color:#151528;
+    margin:15px 0;
+}
+
+.projects-title p{
+    max-width:700px;
+    margin:auto;
+    color:#666;
+    line-height:1.8;
+}
+
+.projects-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:35px;
+}
+
+.project-card{
+
+    background:#fff;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+    border:1px solid transparent;
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-15px);
+
+    border-color:#4F7CFF;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.15);
+
+}
+
+.project-image{
+
+    height:250px;
+
+    overflow:hidden;
+
+}
+
+.project-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.6s;
+
+}
+
+.project-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.project-content{
+
+    padding:30px;
+
+}
+
+.project-content h3{
+
+    font-size:30px;
+
+    color:#151528;
+
+    margin-bottom:15px;
+
+}
+
+.project-content p{
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+.project-tech{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:25px;
+
+}
+
+.project-tech span{
+
+    padding:8px 18px;
+
+    background:#EEF2FF;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:600;
+
+    color:#151528;
+
+    transition:.3s;
+
+}
+
+.project-tech span:hover{
+
+    background:#151528;
+
+    color:#fff;
+
+}
+
+.project-links{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:15px;
+
+}
+
+.project-links a{
+
+    flex:1;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    text-decoration:none;
+
+    padding:14px;
+
+    border-radius:12px;
+
+    background:#151528;
+
+    color:#fff;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.project-links a:hover{
+
+    background:#4F7CFF;
+
+}
+
+@media(max-width:768px){
+
+.projects{
+
+padding:90px 20px;
+
+}
+
+.projects-title h2{
+
+font-size:40px;
+
+}
+
+.projects-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.project-links{
+
+flex-direction:column;
+
+}
+
+}
