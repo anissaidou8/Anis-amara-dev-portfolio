@@ -16,7 +16,7 @@ const projects = [
     //   "",
     tech: ["React", "Node.js", "Express", "MongoDB"],
     github: "#",
-    demo: "https://travel-agency-travel-frontend.vercel.app/",
+    demo: "#",
   },
   {
     // image: project2,
